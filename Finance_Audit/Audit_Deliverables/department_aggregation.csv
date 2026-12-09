@@ -1,0 +1,8 @@
+"department","transaction_count","gross_spend","refunds","net_spend"
+Facilities,5,3870.0,0,3870.0
+HR,5,4900.0,0,4900.0
+IT,6,9250.0,-500.0,8750.0
+Legal,4,9800.0,-500.0,9300.0
+Marketing,5,28000.0,-2000.0,26000.0
+Operations,6,10900.0,-400.0,10500.0
+Sales,4,3950.0,0,3950.0

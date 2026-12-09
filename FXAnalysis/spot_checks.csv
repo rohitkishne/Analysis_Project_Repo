@@ -1,0 +1,6 @@
+transaction_id,date,region,currency,local_amount,rate_to_usd,merged_rate,difference
+TXN-0001,7/9/2024,Africa,KES,4241.64,0.008,0.008,0.00
+TXN-0002,9/25/2024,Europe,GBP,3752.56,1.315,1.315,0.00
+TXN-0003,9/10/2024,Asia,KRW,806.14,0.001,0.001,0.00
+TXN-0004,7/10/2024,North America,USD,2490.94,0.982,0.982,0.00
+TXN-0005,7/17/2024,South America,COP,3062.97,0.000,0.000,0.00

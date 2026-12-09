@@ -1,0 +1,7 @@
+"region","region_code","total_revenue","order_count"
+Central,REG-C,66279.4,18
+East,REG-E,44336.66,16
+North,REG-N,57884.38,20
+South,REG-S,70011.41,22
+Unknown_region,Unknown Region,49737.03,17
+West,REG-W,52376.31,27

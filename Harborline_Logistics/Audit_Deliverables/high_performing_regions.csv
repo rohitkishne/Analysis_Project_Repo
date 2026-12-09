@@ -1,0 +1,6 @@
+region,region_code,total_revenue,order_count,Sales_Target,Target_Variance,Commission_Tier
+Central,REG-C,66279.4,18,60000,6279.4,Tier 1 - 10%
+North,REG-N,57884.38,20,55000,2884.38,Tier 2 - 7%
+South,REG-S,70011.41,22,65000,5011.41,Tier 1 - 10%
+Unknown_region,Unknown Region,49737.03,17,0,49737.03,Not Eligible
+West,REG-W,52376.31,27,50000,2376.31,Tier 3 - 5%

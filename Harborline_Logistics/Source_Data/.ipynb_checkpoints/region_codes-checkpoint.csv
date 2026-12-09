@@ -1,0 +1,6 @@
+region,region_code,territory_manager
+North,REG-N,Manager N
+South,REG-S,Manager S
+East,REG-E,Manager E
+West,REG-W,Manager W
+Central,REG-C,Manager C

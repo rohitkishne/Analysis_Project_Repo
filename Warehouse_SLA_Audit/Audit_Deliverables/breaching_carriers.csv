@@ -1,0 +1,3 @@
+﻿carrier,Max_Hours,Rate_Per_Kg,SLA_Penalty,Total_Shipments,Net_Freight_Cost,Avg_Delivery_Hours,SLA_Breach_Count,Total_SLA_Penalty,SLA_Status
+CarrierA,48,5,10,30,1637.5,54.53,19,190,SLA Breached
+CarrierC,48,5,20,30,1357.5,41.33,10,200,SLA Breached

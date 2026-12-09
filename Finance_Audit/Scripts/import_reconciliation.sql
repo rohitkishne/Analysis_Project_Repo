@@ -1,0 +1,1 @@
+SELECT COUNT(*) as row_count, SUM(gross_amount) as net_amount FROM transactions;

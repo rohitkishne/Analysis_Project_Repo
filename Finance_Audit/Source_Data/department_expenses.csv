@@ -1,0 +1,36 @@
+transaction_date,description,gross_amount,department
+2024-03-01,Office Supplies,250.00,IT
+2024-03-01,Warehouse Rent,5000.00,Operations
+2024-03-04,Recruitment Agency Fee,2500.00,HR
+2024-03-05,Ad Campaign Phase 1,8500.00,Marketing
+2024-03-05,Office Cleaning Services,600.00,Facilities
+2024-03-06,Cloud Hosting Monthly,1200.00,IT
+2024-03-06,Logistics Freight,2200.00,Operations
+2024-03-07,Software Licenses Renewal,2500.00,IT
+2024-03-08,Travel - NY Conference,1800.00,Sales
+2024-03-09,External Legal Counsel,3500.00,Legal
+2024-03-10,Event Sponsorship Deposit,9500.00,Marketing
+2024-03-11,Employee Training Workshop,1200.00,HR
+2024-03-12,Utility Bills,1400.00,Facilities
+2024-03-12,CRM Subscription,600.00,Sales
+2024-03-13,Packaging Supplies,1500.00,Operations
+2024-03-14,Hardware Upgrade,3500.00,IT
+2024-03-15,Refund: Event Sponsorship Partial,-2000.00,Marketing
+2024-03-16,Contract Review Fee,2800.00,Legal
+2024-03-18,Team Lunch,250.00,HR
+2024-03-19,Client Gifts,350.00,Sales
+2024-03-19,HVAC Repair,950.00,Facilities
+2024-03-20,Print Materials,3500.00,Marketing
+2024-03-20,Refund: Damaged Goods Freight,-400.00,Operations
+2024-03-21,Refund: Unused Software Licenses,-500.00,IT
+2024-03-22,Office Snacks and Beverages,150.00,HR
+2024-03-23,External Consultant Fee,3500.00,Legal
+2024-03-25,Influencer Payout,6500.00,Marketing
+2024-03-25,Wellness Program Stipend,800.00,HR
+2024-03-26,Travel - SF Client Meeting,1200.00,Sales
+2024-03-26,Security Services Monthly,800.00,Facilities
+2024-03-27,Equipment Maintenance,1800.00,Operations
+2024-03-28,IT Support Contract,1800.00,IT
+2024-03-29,Office Stationery Restock,120.00,Facilities
+2024-03-30,Refund: Unused Consultant Hours,-500.00,Legal
+2024-03-31,End of Month Audit Fee,400.00,Operations

@@ -1,0 +1,16 @@
+employee_id,name_x,training_completion_date,avg_sales_before,avg_sales_after,pct_change
+E001,Alice Smith,2023-03-15,5050.0,6100.0,20.79
+E002,Bob Jones,2023-03-20,4850.0,5900.0,21.65
+E003,Charlie Brown,2023-04-01,5250.0,6400.0,21.9
+E004,Diana Prince,2023-04-10,5812.5,6750.0,16.13
+E005,Evan Wright,2023-04-15,5187.5,6050.0,16.63
+E006,Fiona Gallagher,2023-03-10,5150.0,6200.0,20.39
+E007,George Martin,2023-03-25,5350.0,6500.0,21.5
+E008,Hannah Abbott,2023-04-05,4987.5,5850.0,17.29
+E009,Ian Malcolm,2023-04-20,5712.5,6650.0,16.41
+E010,Julia Roberts,2023-03-05,5050.0,6100.0,20.79
+E011,Kevin Hart,2023-04-25,4887.5,5750.0,17.65
+E012,Laura Croft,2023-03-30,5650.0,6800.0,20.35
+E013,Mike Ross,2023-04-12,5512.5,6450.0,17.01
+E014,Nancy Wheeler,2023-04-18,5187.5,6050.0,16.63
+E015,Oscar Martinez,2023-03-22,5150.0,6200.0,20.39

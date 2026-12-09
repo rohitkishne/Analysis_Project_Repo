@@ -1,0 +1,51 @@
+transaction_id,date,region,product,currency,local_amount,rate_to_usd,rate_status
+TXN-0001,2024-07-09,Africa,Gadget X,KES,4241.64,0.007781,Published
+TXN-0002,2024-09-25,Europe,Service Pack,GBP,3752.56,1.315,Published
+TXN-0003,2024-09-10,Asia,License Key,KRW,806.14,0.000736,Published
+TXN-0004,2024-07-10,North America,Gadget Y,USD,2490.94,0.981742,Published
+TXN-0005,2024-07-17,South America,Service Pack,COP,3062.97,0.000245,Published
+TXN-0006,2024-07-12,South America,Gadget X,ARS,4305.59,0.001103,Published
+TXN-0007,2024-08-06,Asia,Gadget X,INR,1078.53,0.012107,Published
+TXN-0008,2024-07-30,Asia,Component Z,CNY,1601.96,0.142617,Published
+TXN-0009,2024-07-13,South America,Gadget X,COP,1051.18,0.000246,Published
+TXN-0010,2024-09-10,Asia,Component Z,INR,1642.83,0.011923,Published
+TXN-0011,2024-07-12,North America,Widget B,CAD,1192.88,0.735725,Published
+TXN-0012,2024-07-11,Europe,Widget B,EUR,820.23,1.067646,Published
+TXN-0013,2024-09-25,Asia,Service Pack,KRW,1156.58,0.000745,Published
+TXN-0014,2024-09-07,South America,Component Z,COP,2486.26,0.000254,Published
+TXN-0015,2024-07-15,Europe,Widget A,CHF,1265.97,1.13208,Published
+TXN-0016,2024-07-10,North America,Hardware Unit,USD,3297.01,0.981742,Published
+TXN-0017,2024-07-17,Africa,Gadget Y,EGP,940.27,0.021307,Published
+TXN-0018,2024-08-31,Africa,License Key,KES,4182.72,0.007785,Published
+TXN-0019,2024-08-11,Asia,Hardware Unit,CNY,2845.33,0.138298,Published
+TXN-0020,2024-09-08,Europe,Gadget Y,EUR,1987.45,1.086745,Published
+TXN-0021,2024-07-05,South America,Widget A,BRL,1543.22,0.176791,Published
+TXN-0022,2024-08-18,South America,License Key,ARS,2105.88,0.00109,Published
+TXN-0023,2024-07-14,Asia,Gadget Y,JPY,145678.5,0.00654,Published
+TXN-0024,2024-09-02,Europe,Component Z,GBP,4120.15,1.283007,Published
+TXN-0025,2024-07-06,Europe,Hardware Unit,CHF,3345.67,1.137718,Published
+TXN-0026,2024-08-07,North America,Widget A,MXN,18500.0,0.054074,Published
+TXN-0027,2024-07-03,Asia,Service Pack,CNY,987.5,0.13836,Published
+TXN-0028,2024-08-01,South America,Gadget Y,BRL,2234.1,0.179013,Published
+TXN-0029,2024-07-24,South America,Widget B,BRL,3105.45,0.182257,Published
+TXN-0030,2024-09-12,Asia,Hardware Unit,INR,5432.1,0.01195,Published
+TXN-0031,2024-08-09,Europe,License Key,EUR,1120.3,1.094709,Published
+TXN-0032,2024-07-08,Africa,Component Z,ARS,1890.0,0.001122,Published
+TXN-0033,2024-08-24,Africa,Widget A,KES,3210.55,0.007661,Published
+TXN-0034,2024-09-15,Africa,Service Pack,ZAR,1850.75,0.0562,Published
+TXN-0035,2024-07-20,North America,License Key,CAD,2100.0,0.7315,Published
+TXN-0036,2024-08-15,Europe,Gadget X,GBP,2980.4,1.2754,Published
+TXN-0037,2024-09-05,Asia,Widget B,KRW,234500.0,0.000741,Published
+TXN-0038,2024-07-25,South America,Hardware Unit,COP,4500.0,0.000248,Published
+TXN-0039,2024-08-20,Africa,Gadget X,NGN,125000.0,,Missing
+TXN-0040,2024-09-18,North America,Component Z,USD,1875.25,1.0,Published
+TXN-0041,2024-07-05,Africa,Widget B,ARS,3400.0,0.001104,Published
+TXN-0042,2024-08-10,Europe,Service Pack,CHF,1650.8,1.145,Published
+TXN-0043,2024-09-22,Asia,Gadget X,CNY,1120.45,0.1401,Published
+TXN-0044,2024-07-18,South America,Widget A,ARS,2890.15,,Missing
+TXN-0045,2024-08-28,Africa,Hardware Unit,EGP,1560.3,0.02095,Published
+TXN-0046,2024-09-01,North America,Gadget Y,MXN,22100.5,0.0538,Published
+TXN-0047,2024-07-22,Europe,Widget A,EUR,2340.6,1.0892,Published
+TXN-0048,2024-08-05,Asia,License Key,JPY,98500.0,0.00672,Published
+TXN-0049,2024-09-14,South America,Component Z,BRL,1780.9,0.1805,Published
+TXN-0050,2024-08-02,North America,Service Pack,USD,3150.0,,Missing
